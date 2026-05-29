@@ -1,5 +1,6 @@
 import { server } from "./server.js";
-import DatabaseModel from "../model/DatabaseModel.js";
+import DatabaseModel from "./model/DatabaseModel.js";
+import dotenv from "dotenv";
 
 const port: number = 3333;
 

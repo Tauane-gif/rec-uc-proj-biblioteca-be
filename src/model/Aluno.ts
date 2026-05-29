@@ -1,4 +1,4 @@
-import { AlunoDTO } from "../interface/AlunoDTO"; 
+import { AlunoDTO } from "../interface/AlunoDTO.js";
 import DataBaseModel from "./DatabaseModel.js"; 
 
 const database =  new DataBaseModel().pool; 

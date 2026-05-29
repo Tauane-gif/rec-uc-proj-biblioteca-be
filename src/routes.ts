@@ -1,8 +1,8 @@
 import { Router } from "express";
 import type {Request, Response} from "express";
-import LivroController from "../controller/LivroController.js";
-import AlunoController from "../controller/AlunoController.js";
-import EmprestimoController from "../controller/EmprestimoController.js";
+import LivroController from "./controller/LivroController.js";
+import AlunoController from "./controller/AlunoController.js";
+import EmprestimoController from "./controller/EmprestimoController.js";
 
 const router: Router = Router();
 
