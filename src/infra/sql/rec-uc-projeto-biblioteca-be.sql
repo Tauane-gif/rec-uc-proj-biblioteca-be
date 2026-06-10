@@ -69,7 +69,7 @@ VALUES
 ('Eduardo', 'Pereira', '2009-11-21', 'Rua do Comércio, 404', 'eduardop@email.com', '16995675432'),
 ('Fernanda', 'Dias', '2007-03-17', 'Rua Esperança, 258', 'fernandad@email.com', '16996784321'),
 ('Thiago', 'Cardoso', '2005-07-29', 'Av. Liberdade, 777', 'thiagoc@email.com', '16997893210'),
-('Renata', 'Lopes', '2008-12-01', 'Rua das Acácias, 135', 'renalopes@email.com', '16998902198')
+('Renata', 'Lopes', '2008-12-01', 'Rua das Acácias, 135', 'renalopes@email.com', '16998902198');
 
 SELECT * FROM Aluno;
 --- LIVRO ---
@@ -95,7 +95,7 @@ VALUES
 ('Segredos do Passado', 'Larissa Dias', 'Editora Tempo', '2020', '978-1234567801', 14, 12, 85.00, 'Disponível'),
 ('O Guardião da Chave', 'Eduardo Ribeiro', 'Editora Fantasia', '2015', '978-1234567802', 8, 5, 60.00, 'Disponível'),
 ('A Escola Encantada', 'Camila Barbosa', 'Editora Jovem', '2018', '978-1234567803', 10, 9, 55.00, 'Disponível'),
-('O Mistério do Relógio', 'Felipe Correia', 'Editora Suspense', '2012', '978-1234567804', 7, 4, 65.00, 'Disponível')
+('O Mistério do Relógio', 'Felipe Correia', 'Editora Suspense', '2012', '978-1234567804', 7, 4, 65.00, 'Disponível');
 
 SELECT * FROM Livro;
 
